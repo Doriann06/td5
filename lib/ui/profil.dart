@@ -111,7 +111,7 @@ class ProfileFormState extends State<ProfileForm> {
             decoration: const InputDecoration(label:
             Text('Username')),
           ),
-          const SizedBox(height: 16)
+          const SizedBox(height: 16),
           TextFormField(
             controller: _websiteController,
             decoration: const InputDecoration(label:

@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:supabaseauth/ui/login.dart';
+import 'package:td5/ui/login.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-
+  await dotenv.load(fileName: '../.env'); // chargement du fichier
   await Supabase.initialize(
     url: 'https://hbhwhsvqfmwisnyeimax.supabase.co',
-    anonKey: 'LEGACY_ANON_KEY',
+    anonKey: 'sb_publishable_3NmJXnm027REm2u9PbVD8Q_yPihJ8ZC',
   );
   runApp(MaterialApp(home: LoginScreen()));
 }

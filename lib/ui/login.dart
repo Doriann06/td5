@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:supabaseauth/ui/profil.dart';
+import 'package:td5/ui/profil.dart';
 import 'registration.dart';
 import '../main.dart';
 class LoginScreen extends StatefulWidget {
