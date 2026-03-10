@@ -6,8 +6,8 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await dotenv.load(fileName: '../.env'); // chargement du fichier
   await Supabase.initialize(
-    url: 'https://hbhwhsvqfmwisnyeimax.supabase.co',
-    anonKey: 'sb_publishable_3NmJXnm027REm2u9PbVD8Q_yPihJ8ZC',
+    url: dotenv.env['SUPABASE_URL']!,
+    anonKey: dotenv.env['SUPABASE_ANON_KEY']!,
   );
   runApp(MaterialApp(home: LoginScreen()));
 }
